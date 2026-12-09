@@ -1,25 +1,25 @@
 class Hpds < Formula
   desc "Unified tooling for the Stanford HPDS lab: project templates, machine setup, and repo audits"
   homepage "https://github.com/StanfordHPDS/hpds-cli"
-  version "0.1.11"
+  version "0.1.12"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/StanfordHPDS/hpds-cli/releases/download/v0.1.11/hpds-aarch64-apple-darwin.tar.gz"
-      sha256 "ea3d23df349f188b122b1ec0ceba1c7d7232c25ec953fee698e8d09e5b577477"
+      url "https://github.com/StanfordHPDS/hpds-cli/releases/download/v0.1.12/hpds-aarch64-apple-darwin.tar.gz"
+      sha256 "d11045b5afcc88e5f3ed34436f948175c3fd31ae8c9f2da2049dcb1030cf6c8d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/StanfordHPDS/hpds-cli/releases/download/v0.1.11/hpds-x86_64-apple-darwin.tar.gz"
-      sha256 "84b2db0c44d55340e4382c7ab242424d9ae57e82d8a2b159d1a620dd38e1af64"
+      url "https://github.com/StanfordHPDS/hpds-cli/releases/download/v0.1.12/hpds-x86_64-apple-darwin.tar.gz"
+      sha256 "f548196fac49a3e5aad4253b9dcd92ab506916810e715daf6ee67ba0ac0867b3"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/StanfordHPDS/hpds-cli/releases/download/v0.1.11/hpds-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0f85a55ee587e7c5285828be203b76916ffcc26554b711ede41a240b18421a19"
+      url "https://github.com/StanfordHPDS/hpds-cli/releases/download/v0.1.12/hpds-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "77119b74440abbc5b9165cbad48167050e7192ec5e8a2f6dbaaf8e805ffdf0ef"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/StanfordHPDS/hpds-cli/releases/download/v0.1.11/hpds-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f9992e46c59b5c3517718c4a5794fae90072d67634cd79633c873511eca89ae3"
+      url "https://github.com/StanfordHPDS/hpds-cli/releases/download/v0.1.12/hpds-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "51a9f97513b4c71e94561e6255cc62a62acf467212475202439e65f852fe9050"
     end
   end
   license "MIT"
