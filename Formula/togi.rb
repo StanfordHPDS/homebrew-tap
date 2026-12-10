@@ -1,25 +1,25 @@
 class Togi < Formula
   desc "Polyglot formatter and linter for data science projects: R, Python, Quarto/Markdown, and SQL behind one stable interface"
   homepage "https://github.com/StanfordHPDS/togi"
-  version "0.1.3"
+  version "0.1.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/StanfordHPDS/togi/releases/download/v0.1.3/togi-aarch64-apple-darwin.tar.gz"
-      sha256 "89d419de20c89f7f87d538fc88e05089a15e9ce54afb2d7c5f71afd812c3f83d"
+      url "https://github.com/StanfordHPDS/togi/releases/download/v0.1.4/togi-aarch64-apple-darwin.tar.gz"
+      sha256 "df8a9a0f9ff2dde5b143602e85194883f4b9695b2e02a60977df7ae31d894355"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/StanfordHPDS/togi/releases/download/v0.1.3/togi-x86_64-apple-darwin.tar.gz"
-      sha256 "305c13877d2c9f4cac5634150b45dda76fca9bc75ccf76e9d58403b3258e96cd"
+      url "https://github.com/StanfordHPDS/togi/releases/download/v0.1.4/togi-x86_64-apple-darwin.tar.gz"
+      sha256 "b4a0afee4b594b83378254a8ad771f00288103dee75fcd678403c2c7355aa9bd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/StanfordHPDS/togi/releases/download/v0.1.3/togi-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e2390ab4cefd513734326e7a6c5885a88960818fbbdaf5be2b5f95fcda5a3d3b"
+      url "https://github.com/StanfordHPDS/togi/releases/download/v0.1.4/togi-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a3bb48a42dd65993b71a2d32cd1be2912ff1148ef2b0a73a9a854b01f869fa15"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/StanfordHPDS/togi/releases/download/v0.1.3/togi-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d8a7905f0b3eaa966514765529bfc40ca5a952a6154a75dbe9a5852864a213d5"
+      url "https://github.com/StanfordHPDS/togi/releases/download/v0.1.4/togi-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "06ed5e7ac19f69fa046eb9a7ec7f663e4610dfd4895816281ed1d76a32e24d91"
     end
   end
   license "MIT"
